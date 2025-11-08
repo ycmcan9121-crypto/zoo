@@ -1,0 +1,20 @@
+body {
+  text-align: center;
+  background: #cfcfcf;
+  font-family: 'Arial', sans-serif;
+}
+
+h1 {
+  margin-top: 10px;
+  color: #333;
+}
+
+#game-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+canvas {
+  border: 3px solid #333;
+}
